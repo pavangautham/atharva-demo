@@ -1,5 +1,6 @@
 import { brand, contact, navigation, social } from "@/data/site";
 import BackToTop from "./BackToTop";
+import Emphasis from "./Emphasis";
 
 export default function Footer() {
   return (
@@ -9,7 +10,7 @@ export default function Footer() {
           <div className="sm:col-span-3 lg:col-span-5">
             <p className="font-serif text-2xl font-medium tracking-[0.42em]">{brand.name}</p>
             <p className="display mt-8 max-w-sm text-[2.25rem] leading-[1.08] text-bone/90 sm:text-[2.75rem]">
-              Intelligent Spaces. <em className="text-bronze">Exceptional Experiences.</em>
+              <Emphasis text={brand.tagline} />
             </p>
           </div>
 

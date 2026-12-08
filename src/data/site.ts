@@ -23,9 +23,13 @@ export const themePreview: { defaultTheme: "dark" | "light"; showSwitch: boolean
   showSwitch: true,
 };
 
+/*
+ * Headings use an emphasis convention: words wrapped in *asterisks*
+ * render as the italic bronze phrase (see src/lib/text.ts).
+ */
 export const brand = {
   name: "AGASTYA",
-  tagline: "Intelligent Spaces. Exceptional Experiences.",
+  tagline: "Intelligent Spaces. *Exceptional Experiences.*",
   description:
     "AGASTYA is a premium smart living and integrated technology solutions company that transforms residential and commercial spaces through thoughtfully designed automation, audio-visual integration and intelligent control systems.",
 };
@@ -82,7 +86,7 @@ export const hero: {
   image: ImageAsset;
 } = {
   eyebrow: "AGASTYA | INTELLIGENT LIVING",
-  headline: ["Intelligent Spaces.", "Exceptional Experiences."],
+  headline: ["Intelligent Spaces.", "*Exceptional* Experiences."],
   body: "Where thoughtful design meets intelligent technology. We bring automation, entertainment and integrated control together to create spaces that respond to you.",
   primaryCta: { label: "Explore Our Solutions", href: "#solutions" },
   secondaryCta: { label: "Discover Our Projects", href: "#projects" },
@@ -92,20 +96,21 @@ export const hero: {
 
 export const introduction = {
   label: "THE AGASTYA EXPERIENCE",
-  heading: "Technology should feel effortless.",
+  heading: "Technology should feel *effortless.*",
   paragraphs: [
     "Great technology is not about adding complexity. It is about creating experiences that feel natural.",
     "At Agastya, we bring together automation, lighting, entertainment and integrated technology to transform the way people interact with their spaces.",
     "From thoughtfully designed residences to modern commercial environments, we create intelligent spaces where everything works together seamlessly.",
   ],
   link: { label: "Discover Agastya", href: "#approach" },
+  caption: "Light · Sound · Comfort · Control",
   primaryImage: images.introPrimary,
   detailImage: images.introDetail,
 };
 
 export const approach = {
   eyebrow: "HOW WE WORK",
-  heading: "From vision to intelligent experience.",
+  heading: "From vision to *intelligent experience.*",
   image: images.approach,
   steps: [
     {
@@ -133,7 +138,8 @@ export const approach = {
 
 export const audience = {
   eyebrow: "WHO WE WORK WITH",
-  heading: "Creating better spaces, together.",
+  heading: "Creating better spaces, *together.*",
+  cta: "Begin a collaboration",
   groups: [
     {
       title: "Homeowners",
@@ -160,7 +166,7 @@ export const audience = {
  */
 export const partners = {
   eyebrow: "TECHNOLOGY PARTNERS",
-  heading: "Powered by trusted technology.",
+  heading: "Powered by *trusted technology.*",
   body: "We work with technology platforms and brands to create integrated solutions tailored to each space.",
   slots: [
     { category: "Control Platform", name: "Partner Brand" },
@@ -175,7 +181,8 @@ export const partners = {
 };
 
 export const finalCta = {
-  heading: "Let's create something intelligent.",
+  eyebrow: "Begin your project",
+  heading: "Let's create something *intelligent.*",
   body: "Have a space in mind? Let's explore how the right technology can transform the way you experience it.",
   cta: "Start a Conversation",
   image: images.cta,

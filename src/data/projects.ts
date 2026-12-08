@@ -24,9 +24,10 @@ export type Project = {
 
 export const projectsIntro = {
   eyebrow: "SELECTED WORK",
-  heading: "Spaces transformed through technology.",
+  heading: "Spaces transformed *through technology.*",
   body: "Every project begins with a vision. Explore how thoughtful planning and integrated technology come together to create exceptional spaces.",
   cta: "View All Projects",
+  viewerCta: "Plan a similar space",
 };
 
 export const projects: Project[] = [

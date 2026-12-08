@@ -6,6 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { projects, projectsIntro, type Project } from "@/data/projects";
 import RevealSection from "./RevealSection";
 import SectionIndex from "./SectionIndex";
+import Emphasis from "./Emphasis";
 import ProjectViewer from "./ProjectViewer";
 
 function DemoTag() {
@@ -38,7 +39,7 @@ export default function FeaturedProjects() {
           <div className="lg:col-span-7">
             <SectionIndex index="03" label={projectsIntro.eyebrow} />
             <h2 id="projects-title" data-split className="display mt-10 text-[clamp(2.75rem,6.2vw,6rem)]">
-              Spaces transformed <em className="text-bronze">through technology.</em>
+              <Emphasis text={projectsIntro.heading} />
             </h2>
           </div>
           <div className="lg:col-span-4 lg:col-start-9 lg:pb-4">

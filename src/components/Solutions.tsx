@@ -6,6 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { solutions, solutionsIntro, type Solution } from "@/data/solutions";
 import RevealSection from "./RevealSection";
 import SectionIndex from "./SectionIndex";
+import Emphasis from "./Emphasis";
 import SolutionDetail from "./SolutionDetail";
 
 /**
@@ -99,7 +100,7 @@ export default function Solutions() {
               data-split
               className="display mt-10 max-w-4xl text-[clamp(2.75rem,6.2vw,6rem)]"
             >
-              Technology designed around <em className="text-bronze">the way you live.</em>
+              <Emphasis text={solutionsIntro.heading} />
             </h2>
           </div>
           <p data-reveal className="max-w-sm text-[15px] leading-[1.85] text-stone lg:col-span-4 lg:pb-4">

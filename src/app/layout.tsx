@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
 import { brand, themePreview } from "@/data/site";
 import { themeBootScript } from "@/lib/theme";
+import { plainText } from "@/lib/text";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -20,7 +21,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: `${brand.name} — ${brand.tagline}`,
+  title: `${brand.name} — ${plainText(brand.tagline)}`,
   description: brand.description,
 };
 

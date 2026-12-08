@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { projects } from "@/data/projects";
+import { projects, projectsIntro } from "@/data/projects";
 import { useContact } from "./ContactProvider";
 import Overlay, { cineEase } from "./Overlay";
 
@@ -127,7 +127,7 @@ export default function ProjectViewer({
                     }}
                     className="link-line mt-8 pb-1 text-[12px] font-semibold uppercase tracking-[0.22em] text-bone"
                   >
-                    Plan a similar space
+                    {projectsIntro.viewerCta}
                   </button>
                 </div>
               </motion.div>

@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import Image from "next/image";
 import { ArrowDown, ArrowRight } from "lucide-react";
 import { hero } from "@/data/site";
+import Emphasis from "./Emphasis";
 import { EASE, gsap, MOTION_OK, SplitText, useGSAP } from "@/lib/animations";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
@@ -144,8 +145,7 @@ export default function Hero() {
             >
               <span className="hero-line block">{hero.headline[0]}</span>
               <span className="hero-line block italic text-bone/90">
-                <span className="text-bronze/95">{hero.headline[1].split(" ")[0]}</span>{" "}
-                {hero.headline[1].split(" ").slice(1).join(" ")}
+                <Emphasis text={hero.headline[1]} className="text-bronze/95" />
               </span>
             </h1>
           </div>

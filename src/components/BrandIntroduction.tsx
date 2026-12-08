@@ -3,11 +3,9 @@ import { ArrowRight } from "lucide-react";
 import { introduction } from "@/data/site";
 import RevealSection from "./RevealSection";
 import SectionIndex from "./SectionIndex";
+import Emphasis from "./Emphasis";
 
 export default function BrandIntroduction() {
-  const words = introduction.heading.split(" ");
-  const last = words.pop();
-
   return (
     <RevealSection id="about" aria-labelledby="about-title" className="relative overflow-hidden bg-ink py-28 sm:py-36 lg:py-48">
       <div className="shell">
@@ -52,7 +50,7 @@ export default function BrandIntroduction() {
               data-reveal
               className="absolute -bottom-10 right-0 hidden whitespace-nowrap text-[10px] uppercase tracking-[0.3em] text-stone/70 sm:-bottom-16 sm:block"
             >
-              Light · Sound · Comfort · Control
+              {introduction.caption}
             </p>
           </div>
 
@@ -63,7 +61,7 @@ export default function BrandIntroduction() {
               data-split
               className="display text-[clamp(2.75rem,6vw,5.75rem)]"
             >
-              {words.join(" ")} <em className="text-bronze">{last}</em>
+              <Emphasis text={introduction.heading} />
             </h2>
 
             <div className="mt-10 space-y-6 text-[15px] leading-[1.85] text-stone sm:text-base lg:mt-14">

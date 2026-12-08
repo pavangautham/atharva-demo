@@ -14,7 +14,7 @@ export type Solution = {
 
 export const solutionsIntro = {
   eyebrow: "OUR EXPERTISE",
-  heading: "Technology designed around the way you live.",
+  heading: "Technology designed around *the way you live.*",
   body: "Every space has a different purpose. Our solutions are thoughtfully designed to complement the way you live, work and experience your environment.",
 };
 

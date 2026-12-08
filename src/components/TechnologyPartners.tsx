@@ -1,6 +1,7 @@
 import { partners } from "@/data/site";
 import RevealSection from "./RevealSection";
 import SectionIndex from "./SectionIndex";
+import Emphasis from "./Emphasis";
 
 /**
  * Placeholder partner wall. Each slot names a technology category only —
@@ -14,7 +15,7 @@ export default function TechnologyPartners() {
           <div className="lg:col-span-7">
             <SectionIndex index="06" label={partners.eyebrow} />
             <h2 id="partners-title" data-split className="display mt-10 text-[clamp(2.75rem,6vw,5.75rem)]">
-              Powered by <em className="text-bronze">trusted technology.</em>
+              <Emphasis text={partners.heading} />
             </h2>
           </div>
           <p data-reveal className="max-w-sm text-[15px] leading-[1.85] text-stone lg:col-span-4 lg:col-start-9 lg:pb-4">

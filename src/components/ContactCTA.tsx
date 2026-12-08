@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { contact, finalCta, whatsapp } from "@/data/site";
 import RevealSection from "./RevealSection";
+import Emphasis from "./Emphasis";
 import { useContact } from "./ContactProvider";
 
 export default function ContactCTA() {
@@ -34,14 +35,14 @@ export default function ContactCTA() {
 
       <div className="shell text-center">
         <p data-reveal className="eyebrow text-bone/70">
-          Begin your project
+          {finalCta.eyebrow}
         </p>
         <h2
           id="contact-title"
           data-split
           className="display mx-auto mt-8 max-w-5xl text-[clamp(3rem,8.5vw,8.5rem)] leading-[0.96]"
         >
-          Let&apos;s create something <em className="text-bronze">intelligent.</em>
+          <Emphasis text={finalCta.heading} />
         </h2>
         <p data-reveal className="mx-auto mt-10 max-w-xl text-base leading-[1.8] text-bone/75 sm:text-lg">
           {finalCta.body}

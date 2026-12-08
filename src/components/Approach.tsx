@@ -5,6 +5,7 @@ import Image from "next/image";
 import { approach } from "@/data/site";
 import { applyReveals, gsap, MOTION_OK, useGSAP } from "@/lib/animations";
 import SectionIndex from "./SectionIndex";
+import Emphasis from "./Emphasis";
 
 export default function Approach() {
   const root = useRef<HTMLElement>(null);
@@ -70,7 +71,7 @@ export default function Approach() {
           <div className="lg:col-span-6">
             <SectionIndex index="04" label={approach.eyebrow} />
             <h2 id="approach-title" data-split className="display mt-10 text-[clamp(2.75rem,6vw,5.75rem)]">
-              From vision to <em className="text-bronze">intelligent experience.</em>
+              <Emphasis text={approach.heading} />
             </h2>
           </div>
           <div className="lg:col-span-5 lg:col-start-8">

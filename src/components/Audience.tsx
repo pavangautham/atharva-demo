@@ -6,6 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { audience } from "@/data/site";
 import RevealSection from "./RevealSection";
 import SectionIndex from "./SectionIndex";
+import Emphasis from "./Emphasis";
 import { useContact } from "./ContactProvider";
 
 export default function Audience() {
@@ -20,7 +21,7 @@ export default function Audience() {
         <div className="mt-10 grid gap-16 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-7">
             <h2 id="audience-title" data-split className="display text-[clamp(2.75rem,6vw,5.75rem)]">
-              Creating better spaces, <em className="text-bronze">together.</em>
+              <Emphasis text={audience.heading} />
             </h2>
 
             <ul className="mt-16 border-t border-line lg:mt-24">
@@ -85,7 +86,7 @@ export default function Audience() {
               onClick={() => openContact()}
               className="link-line mt-10 pb-1 text-[12px] font-semibold uppercase tracking-[0.22em] text-bone"
             >
-              Begin a collaboration
+              {audience.cta}
             </button>
           </div>
 

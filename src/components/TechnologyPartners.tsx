@@ -27,22 +27,26 @@ export default function TechnologyPartners() {
           {partners.slots.map((slot, i) => (
             <li
               key={slot.category}
-              data-reveal
-              className="group relative flex aspect-[4/3] flex-col justify-between border-b border-r border-line p-5 transition-colors duration-700 hover:bg-ink-3 sm:aspect-[16/10] sm:p-8"
+              className="group relative flex min-h-[136px] flex-col border-b border-r border-line transition-colors duration-700 hover:bg-ink-3 sm:aspect-[16/10] sm:min-h-0"
             >
-              <span className="flex items-center justify-between text-[10px] uppercase tracking-[0.24em] text-stone/70">
-                <span>{slot.category}</span>
-                <span className="hidden font-serif text-sm normal-case italic tracking-normal sm:inline">
-                  {String(i + 1).padStart(2, "0")}
+              {/* Reveal animates the content, never the bordered cell, so grid lines stay aligned. */}
+              <div data-reveal className="flex flex-1 flex-col justify-between gap-5 p-4 sm:p-8">
+                <span className="flex items-start justify-between gap-3 text-[9px] uppercase leading-snug tracking-[0.2em] text-stone/80 sm:text-[10px] sm:tracking-[0.24em]">
+                  <span>{slot.category}</span>
+                  <span className="hidden font-serif text-sm normal-case italic tracking-normal sm:inline">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
                 </span>
-              </span>
-              <span className="flex flex-col items-center justify-center gap-2 text-center">
-                <span className="font-serif text-xl tracking-[0.18em] text-bone/35 transition-colors duration-700 group-hover:text-bone/70 sm:text-2xl">
-                  {slot.name.toUpperCase()}
+                <span className="flex flex-col items-center justify-center gap-2 text-center">
+                  <span className="whitespace-nowrap font-serif text-[13px] tracking-[0.1em] min-[400px]:text-[15px] min-[400px]:tracking-[0.14em] text-bone/40 transition-colors duration-700 group-hover:text-bone/70 sm:text-2xl sm:tracking-[0.18em]">
+                    {slot.name.toUpperCase()}
+                  </span>
+                  <span className="block h-px w-6 bg-bronze/40 transition-all duration-700 group-hover:w-12 group-hover:bg-bronze" />
                 </span>
-                <span className="block h-px w-6 bg-bronze/40 transition-all duration-700 group-hover:w-12 group-hover:bg-bronze" />
-              </span>
-              <span className="text-[10px] uppercase tracking-[0.2em] text-stone/40">Logo placeholder</span>
+                <span className="hidden text-[10px] uppercase tracking-[0.2em] text-stone/40 sm:block">
+                  Logo placeholder
+                </span>
+              </div>
             </li>
           ))}
         </ul>

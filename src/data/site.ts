@@ -56,12 +56,12 @@ export const contact = {
 };
 
 /**
- * PLACEHOLDER WhatsApp number — international format, digits only.
- * Replace with Agastya's business number. The floating button
- * links to https://wa.me/<number>.
+ * WhatsApp business number — international format, digits only
+ * (country code 91 + 10-digit mobile number). Used by the floating
+ * button and the final call to action: https://wa.me/<number>.
  */
 export const whatsapp = {
-  number: "910000000000",
+  number: "919741735682",
   message: "Hello Agastya, I'd like to discuss a project.",
 };
 

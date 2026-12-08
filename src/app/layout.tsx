@@ -23,6 +23,9 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   title: `${brand.name} — ${plainText(brand.tagline)}`,
   description: brand.description,
+  // PROTOTYPE: keep the client-approval preview out of search engines.
+  // Remove (or set index: true) for the public launch.
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
